@@ -1,12 +1,13 @@
 cask "bollard" do
-  version "4.0.2"
-  sha256 "9d5f420eb16d51c6dd8a60d87dae0c2d9d9a6b36c04a50007fe75e8a9913a040"
+  version "4.1.0"
+  sha256 "305ec3df6d5273b6bc766794e91eedcac109d3857e6070886497ccff801b5c9a"
 
   url "https://github.com/fortunexbt/bollard/releases/download/v#{version}/Bollard-#{version}.dmg"
   name "Bollard"
   desc "Menu bar panel for every server, script and agent you left running"
   homepage "https://github.com/fortunexbt/bollard"
 
+  auto_updates true
   depends_on arch: :arm64
   depends_on macos: :tahoe
 
