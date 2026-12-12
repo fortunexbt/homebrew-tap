@@ -1,6 +1,6 @@
 cask "bollard" do
-  version "4.1.0"
-  sha256 "305ec3df6d5273b6bc766794e91eedcac109d3857e6070886497ccff801b5c9a"
+  version "4.1.1"
+  sha256 "65249b5771356de4f2d967300c5081f1b9165ce13076525278848f9ed74ba8e4"
 
   url "https://github.com/fortunexbt/bollard/releases/download/v#{version}/Bollard-#{version}.dmg"
   name "Bollard"
